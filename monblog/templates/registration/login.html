@@ -1,0 +1,33 @@
+{% extends 'monblog/base.html' %}
+
+{% block titre %}Connexion{% endblock %}
+
+{% block contenu %}
+<div class="row mt4">
+    <div class="col-md-6 offet-md-3">
+        <div class="card shadow">
+            <div class="card-body p-5">
+                <h1 class="text-center mb-4">🔐 Connexion</h1>
+                <hr>
+                <form method="POST">
+                    {% csrf_token %}
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Nom d utilisateur</label>
+                            <input type="text" name="username" class="form-control" placeholder="Votre nom d'utilisateur">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Mot de passe</label>
+                            <input type="password" name="password" class="form-control" placeholder="Votre mot de passe">
+                        </div>
+                    <div class="text-center mt-4">
+                        <button type="submit" class="btn btn-primary btn lg">
+                            Se connecter
+                        </button>
+                        <a href="/" class="btn btn-outline-secondary btn-lg ms-2">Annuler</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

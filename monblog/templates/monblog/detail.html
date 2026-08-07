@@ -1,0 +1,26 @@
+{% extends 'monblog/base.html' %}
+
+{% block titre %}{{ article.titre }}{% endblock %}
+
+{% block contenu %}
+<div class="row mt-4">
+    <div class="col-md-8 offset-md-2">
+        <div class="card shadow">
+            <div class="card-body p-5">
+                <h1 class="card-title">{{ article.titre }}</h1>
+                <hr>
+                <p class="text-muted">
+                    📅 Publié le : {{ article.date }}
+                </p>
+                <hr>
+                <p class="lead">{{ article.contenu }}</p>
+                <div class="text-center mt-4">
+                    <a href="/" class="btn btn-primary">
+                        ← Retour aux articles
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% extends 'monblog/base.html' %}
+
+{% block titre %}A propos{% endblock %}
+
+{% block contenu %}
+<div class="row mt-4">
+    <div class="col-md-8 offset-md-2">
+        <div class="card shadow">
+            <div class="card-body p-5">
+                <h1 class="card-title text-center mb-4">👨‍💻 A propos de moi</h1>
+                <hr>
+                <p class="lead">Je m'appelle <strong>Emmanuel Long</strong>.</p>
+                <p>Je suis passionné de programmation web.</p>
+                <p>J'apprends Django avec Claude AI !</p>
+                <div class="text-center mt-4">
+                    <a href="/contact/" class="btn btn-primary">Me contacter</a>
+                    <a href="/" class="btn btn-outline-secondary ms-2">Accueil</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

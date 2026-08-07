@@ -1,0 +1,39 @@
+{% extends 'monblog/base.html' %}
+
+{% block titre %}Inscription{% endblock %}
+
+{% block contenu %}
+<div class="row mt-4">
+    <div class="col-md-6 offset-md-3">
+        <div class="card shadow">
+            <div class="card-body p-5">
+                <h1 class="text-center mb-4">📝 Inscription</h1>
+                <hr>
+                <form method="POST">
+                    {% csrf_token %}
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Nom d'utilisateur</label>
+                        <input type="text" name="username" class="form-control" placeholder="Choisissez un nom d'utilisateur">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Mot de passe</label>
+                        <input type="password" name="password1" class="form-control" placeholder="Choisissez un mot de passe">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Confirmer le mot de passe</label>
+                        <input type="password" name="password2" class="form-control" placeholder="Répétez votre mot de passe">
+                    </div>
+                    <div class="text-center mt-4">
+                        <button type="submit" class="btn btn-success btn-lg">
+                            Créer mon compte
+                        </button>
+                        <a href="/accounts/login/" class="btn btn-outline-secondary btn-lg ms-2">
+                            Connexion
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

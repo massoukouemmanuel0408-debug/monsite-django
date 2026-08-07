@@ -1,0 +1,31 @@
+{% extends 'monblog/base.html' %}
+
+{% block titre %}Contact{% endblock %}
+
+{% block contenu %}
+<div class="row mt-4">
+    <div class="col-md-8 offset-md-2">
+        <div class="card shadow">
+            <div class="card-body p-5">
+                <h1 class="text-center mb-4">📩 Contactez-moi !</h1>
+                <hr>
+                <form method="POST">
+                    {% csrf_token %}
+                    {% for field in form %}
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">{{ field.label }}</label>
+                            {{ field }}
+                        </div>
+                    {% endfor %}
+                    <div class="text-center mt-4">
+                        <button type="submit" class="btn btn-primary btn-lg">
+                            Envoyer le message
+                        </button>
+                        <a href="/" class="btn btn-outline-secondary btn-lg ms-2">Annuler</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

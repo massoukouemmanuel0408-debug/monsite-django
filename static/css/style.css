@@ -1,0 +1,38 @@
+/* Mon style personnalisé */
+body {
+    background-color: linear-gradient(135deg, #2743c0 0%, #440183 100%);
+    min-height: 100vh;
+
+}
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    
+}
+
+.card {
+    border: none;
+    transition: transform 0.3, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2) !important;
+}
+
+.hero {
+    background: linear-gradient(135deg, #1a1A2e, #16213e);
+    color: white;
+    border-radius: 15px;
+    padding: 60px !important;
+}
+
+.badge {
+    font-size: 0.9rem !important;
+    padding: 8px 15px !important;
+}
